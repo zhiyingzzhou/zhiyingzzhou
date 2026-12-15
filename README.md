@@ -17,7 +17,7 @@
 <div align="center">
 
 <!--START_SECTION:summary-->
-`357` stars earned · `47` public repos · `28` followers · refreshed `2026-12-14 14:03 UTC`
+`358` stars earned · `47` public repos · `28` followers · refreshed `2026-12-15 13:55 UTC`
 <!--END_SECTION:summary-->
 
 </div>
@@ -94,7 +94,7 @@ I build self-hosted products and browser tooling — TypeScript end to end, Clou
 
 > <a href="https://github.com/zhiyingzzhou/renewlet"><img alt="renewlet" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-renewlet-renewlet-featured.svg" width="89" height="24"></a>
 >
-> `331` stars · TypeScript · updated `2026-12-04`
+> `332` stars · TypeScript · updated `2026-12-04`
 >
 > Self-hosted subscription tracker for recurring renewals, with timezone-aware reminders, ten notification channels, budgets, and spending insights.
 
@@ -158,7 +158,7 @@ I build self-hosted products and browser tooling — TypeScript end to end, Clou
     <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/zhiyingzzhou"><img alt="zhiyingzzhou" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-zhiyingzzhou-zhiyingzzhou-compact.svg" width="122" height="24"></a></td>
     <td valign="top">no description</td>
     <td width="14%" valign="top"><sub>JavaScript</sub></td>
-    <td width="15%" align="right" valign="top"><sub><code>2026-12-13</code></sub></td>
+    <td width="15%" align="right" valign="top"><sub><code>2026-12-14</code></sub></td>
   </tr>
   <tr>
     <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/renewlet"><img alt="renewlet" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-renewlet-renewlet-compact.svg" width="89" height="24"></a></td>
