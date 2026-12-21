@@ -17,7 +17,7 @@
 <div align="center">
 
 <!--START_SECTION:summary-->
-`357` stars earned · `47` public repos · `28` followers · refreshed `2026-12-21 05:39 UTC`
+`357` stars earned · `48` public repos · `28` followers · refreshed `2026-12-21 15:18 UTC`
 <!--END_SECTION:summary-->
 
 </div>
@@ -94,7 +94,7 @@ I build self-hosted products and browser tooling — TypeScript end to end, Clou
 
 > <a href="https://github.com/zhiyingzzhou/renewlet"><img alt="renewlet" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-renewlet-renewlet-featured.svg" width="89" height="24"></a>
 >
-> `331` stars · TypeScript · updated `2026-12-04`
+> `331` stars · TypeScript · updated `2026-12-21`
 >
 > Self-hosted subscription tracker for recurring renewals, with timezone-aware reminders, ten notification channels, budgets, and spending insights.
 
@@ -155,16 +155,22 @@ I build self-hosted products and browser tooling — TypeScript end to end, Clou
     <th align="right" width="15%">Updated</th>
   </tr>
   <tr>
-    <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/zhiyingzzhou"><img alt="zhiyingzzhou" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-zhiyingzzhou-zhiyingzzhou-compact.svg" width="122" height="24"></a></td>
-    <td valign="top">no description</td>
-    <td width="14%" valign="top"><sub>JavaScript</sub></td>
-    <td width="15%" align="right" valign="top"><sub><code>2026-12-20</code></sub></td>
+    <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/hoprism"><img alt="hoprism" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-hoprism-hoprism-compact.svg" width="79" height="24"></a></td>
+    <td valign="top">Self-hosted web panel for Mihomo, Mihomo Smart, sing-box (reF1nd), Honk, and dae — manage subscriptions, ove…</td>
+    <td width="14%" valign="top"><sub>—</sub></td>
+    <td width="15%" align="right" valign="top"><sub><code>2026-12-21</code></sub></td>
   </tr>
   <tr>
     <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/renewlet"><img alt="renewlet" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-renewlet-renewlet-compact.svg" width="89" height="24"></a></td>
     <td valign="top">Self-hosted subscription tracker for recurring renewals, with timezone-aware reminders, ten notification cha…</td>
     <td width="14%" valign="top"><sub>TypeScript</sub></td>
-    <td width="15%" align="right" valign="top"><sub><code>2026-12-04</code></sub></td>
+    <td width="15%" align="right" valign="top"><sub><code>2026-12-21</code></sub></td>
+  </tr>
+  <tr>
+    <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/zhiyingzzhou"><img alt="zhiyingzzhou" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-zhiyingzzhou-zhiyingzzhou-compact.svg" width="122" height="24"></a></td>
+    <td valign="top">no description</td>
+    <td width="14%" valign="top"><sub>JavaScript</sub></td>
+    <td width="15%" align="right" valign="top"><sub><code>2026-12-21</code></sub></td>
   </tr>
   <tr>
     <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/engineering-skills"><img alt="engineering-skills" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-engineering-skills-engineering-skills-compact.svg" width="162" height="24"></a></td>
@@ -177,12 +183,6 @@ I build self-hosted products and browser tooling — TypeScript end to end, Clou
     <td valign="top">Olyq 是一个开源浏览器扩展。它把多模型对话、助手、话题、网页上下文、页面工具、Paint、搜索、远程 MCP、记忆和备…</td>
     <td width="14%" valign="top"><sub>TypeScript</sub></td>
     <td width="15%" align="right" valign="top"><sub><code>2026-07-13</code></sub></td>
-  </tr>
-  <tr>
-    <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/sonarqube-issue-mcp"><img alt="sonarqube-issue-mcp" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-sonarqube-issue-mcp-sonarqube-issue-mcp-compact.svg" width="186" height="24"></a></td>
-    <td valign="top">基于 SonarQube 项目 URL 查询 findings、overview、quality gate 与项目指标的 MCP 服务。</td>
-    <td width="14%" valign="top"><sub>TypeScript</sub></td>
-    <td width="15%" align="right" valign="top"><sub><code>2026-03-23</code></sub></td>
   </tr>
 </table>
 <!--END_SECTION:recent-->
