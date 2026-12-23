@@ -17,7 +17,7 @@
 <div align="center">
 
 <!--START_SECTION:summary-->
-`357` stars earned · `48` public repos · `28` followers · refreshed `2026-12-22 23:05 UTC`
+`357` stars earned · `48` public repos · `28` followers · refreshed `2026-12-23 05:59 UTC`
 <!--END_SECTION:summary-->
 
 </div>
@@ -158,7 +158,7 @@ I build self-hosted products and browser tooling — TypeScript end to end, Clou
     <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/hoprism"><img alt="hoprism" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-hoprism-hoprism-compact.svg" width="79" height="24"></a></td>
     <td valign="top">Self-hosted web panel for Mihomo, Mihomo Smart, sing-box (reF1nd), Honk, and dae — manage subscriptions, ove…</td>
     <td width="14%" valign="top"><sub>TypeScript</sub></td>
-    <td width="15%" align="right" valign="top"><sub><code>2026-12-22</code></sub></td>
+    <td width="15%" align="right" valign="top"><sub><code>2026-12-23</code></sub></td>
   </tr>
   <tr>
     <td width="26%" valign="top"><a href="https://github.com/zhiyingzzhou/zhiyingzzhou"><img alt="zhiyingzzhou" src="https://raw.githubusercontent.com/zhiyingzzhou/zhiyingzzhou/main/assets/repo-links/zhiyingzzhou-zhiyingzzhou-zhiyingzzhou-compact.svg" width="122" height="24"></a></td>
